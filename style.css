@@ -1,0 +1,36 @@
+:root{
+  --bg:#0f1724; --card:#0b1220; --muted:#9aa7b2; --accent:#4f46e5;
+  --maxw:1100px;
+  --radius:12px;
+  color-scheme: dark;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:#071023; color:#e6eef6;
+  font-family: Inter, system-ui, sans-serif;
+  line-height:1.5;
+}
+.container{max-width:var(--maxw); margin:auto; padding:20px;}
+.site-header{border-bottom:1px solid rgba(255,255,255,0.05)}
+.site-header .container{display:flex; gap:16px; align-items:center}
+.brand{display:flex; align-items:center; gap:10px; text-decoration:none; color:white}
+.logo{width:36px; height:36px}
+.nav{margin-left:auto; display:flex; gap:12px}
+.nav a{text-decoration:none; color:var(--muted)}
+.nav a:hover{color:white}
+
+.hero{padding:60px 20px}
+.lead{color:var(--muted); max-width:70%}
+.cta-row{display:flex; gap:12px; margin-top:20px}
+.btn{background:var(--accent); color:white; padding:10px 16px; border-radius:8px; text-decoration:none}
+.btn.ghost{background:transparent; border:1px solid var(--muted)}
+.btn.small{padding:6px 10px}
+
+.features{display:flex; gap:16px; margin-top:30px}
+.features article{background:#0b1220; padding:16px; border-radius:10px; flex:1}
+
+.gallery-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:16px}
+.thumb{background:#0b1220; padding:8px; border-radius:8px; text-align:center}
+.thumb img{width:100%; border-radius:6px}
+
+.site-footer{text-align:center; padding:20px; color:var(--muted);}

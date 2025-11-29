@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Deep Anomaly Discovery — anomaly-astro</title>
+  <link rel="stylesheet" href="styles/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" alt="logo" class="logo" />
+        <span>anomaly-astro</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="data.html">Data & Models</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="notebooks.html">Notebooks</a>
+        <a href="about.html">About / Deploy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container hero">
+    <h1>Deep Anomaly Discovery in Time-Domain Astronomy</h1>
+    <p class="lead">
+      Self-supervised multimodal pipeline for detecting and modeling previously-unknown transient phenomena.
+      This website hosts the prototype dataset, embeddings, anomaly outputs, notebooks, and documentation.
+    </p>
+
+    <div class="cta-row">
+      <a class="btn" href="data.html">Browse Data</a>
+      <a class="btn ghost" href="gallery.html">View Gallery</a>
+    </div>
+
+    <section class="features">
+      <article>
+        <h3>Multimodal Encoder</h3>
+        <p>Self-supervised feature extractor using lightcurves + image stamps.</p>
+      </article>
+      <article>
+        <h3>Anomaly Ranking</h3>
+        <p>Distance-in-latent-space scoring + clustering reveals novel object classes.</p>
+      </article>
+      <article>
+        <h3>Science Fits</h3>
+        <p>MCMC fitting pipeline approximates physical parameters of candidates.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> anomaly-astro • Built by Krish Dua</p>
+    </div>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
